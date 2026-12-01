@@ -1,0 +1,138 @@
+{
+ "summary": {
+  "repo": "JinnZ2/Sovereign-Octahedral-Mandala-Substrate-SOMS-",
+  "base_commit": "e3ed3959678a7994647a49f8afd414d7644582d1",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 4,
+   "FALSE_POSITIVE": 1
+  },
+  "kind_hint_counts": {
+   "CLAIM_VALUE": 5
+  },
+  "computed_output_excluded": {
+   "values": 0,
+   "files": 0
+  },
+  "values_edited": 0,
+  "efficiency_scope_missing": 0,
+  "slots_added_2026_12_01": [
+   "boundary",
+   "environment_window"
+  ]
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "experiments/terrain_prior/morphologies.json",
+   "json_path": "high_pressure_small_contact.ankle_to_foot_ratio",
+   "value": 0.35,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-002",
+   "file": "experiments/terrain_prior/morphologies.json",
+   "json_path": "low_pressure_broad_contact.ankle_to_foot_ratio",
+   "value": 0.9,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-003",
+   "file": "experiments/terrain_prior/morphologies.json",
+   "json_path": "mid_pressure_exposed_joints.ankle_to_foot_ratio",
+   "value": 0.2,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-004",
+   "file": "kitchi-ogima/state.json",
+   "json_path": "pieces[1].probability_vector.accurate_to_substrate",
+   "value": 0.8,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-005",
+   "file": "docs/experiment_07_returns.json",
+   "json_path": "D1_85_pair_split",
+   "value": 633,
+   "candidate_class": "FALSE_POSITIVE",
+   "signals": [
+    "counts (sum 633), not fractions"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": null,
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  }
+ ],
+ "computed_output_files": {}
+}
