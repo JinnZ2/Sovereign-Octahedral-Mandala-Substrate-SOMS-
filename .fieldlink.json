@@ -40,7 +40,7 @@
           { "remote": "ontology/_id_registry.json", "as": "atlas/remote/rosetta/id_registry.json" },
           { "remote": "rules/expand.jsonl", "as": "atlas/remote/rosetta/expand.jsonl" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "mandala-computing",
@@ -71,7 +71,7 @@
           { "remote": "holographic_mandala.py", "as": "atlas/remote/mandala/holographic_mandala.py" },
           { "remote": "sovereign_integration.py", "as": "atlas/remote/mandala/sovereign_integration.py" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "living-intelligence",
@@ -116,7 +116,7 @@
           "protocols/rosetta_bridge.py",
           "protocols/sensor_bridge.py"
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "geometric-to-binary",
@@ -151,7 +151,7 @@
           { "remote": "bridge_contract_manifest.json", "as": "atlas/remote/g2b/bridge_contract_manifest.json" },
           { "remote": "Silicon/octahedral_state_encoder.json", "as": "atlas/remote/g2b/octahedral_state_encoder.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "resilience",
@@ -289,7 +289,7 @@
           { "remote": "atlas_index.json", "as": "atlas/remote/polyhedral-intelligence/atlas_index.json" },
           { "remote": "five_field_schema_map.json", "as": "atlas/remote/polyhedral-intelligence/five_field_schema_map.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "fractal-compass-core",
@@ -313,7 +313,7 @@
           { "remote": "bloom_logic.json", "as": "atlas/remote/fractal-compass-core/bloom_logic.json" },
           { "remote": "glyph_set.json", "as": "atlas/remote/fractal-compass-core/glyph_set.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       }
     ],
 
