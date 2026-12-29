@@ -41,7 +41,7 @@
       "added": "v1 scaffold",
       "validated": "kernel-consistent, substrate-confirmed by speaker",
       "scope": "the core principle (agaas-) and its Ojibwe substrate",
-      "provenance": "Ojibwe substrate, named by Kavik",
+      "provenance": "Ojibwe substrate, named by the owner",
       "probability_vector": {"accurate_to_substrate": 0.85, "translation_loss_residual": 0.15}
     },
     {
